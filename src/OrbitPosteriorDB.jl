@@ -63,6 +63,7 @@ end astrom_like_1 astrom_like_2
     plx ~ truncated(Normal(173.57398986816406,0.01704956591129303), lower=0.0)
 end b
 
-provide_target(::Val{:GL229A}) = Octofitter.LogDensityModel(GL229A; autodiff=:ForwardDiff, verbosity=4)
+const gl229a_target = Octofitter.LogDensityModel(GL229A; autodiff=:ForwardDiff, verbosity=4)
+provide_target(::Val{:GL229A}) = gl229a_target
 
 end 
